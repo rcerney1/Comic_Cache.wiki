@@ -18,10 +18,11 @@
 -  Users should be able to update their review for a Product.
 -  Users should be able to delete their review from a Product.
 
-### Shopping Cart (Partial CRUD)
+### Shopping Cart (Full CRUD)
 -  Users should be able to view all products added to their cart.
 -  Users should be able to add products to their shopping cart.
 -  Users should be able to remove products from their shopping cart.
+-  Users should be able to adjust cart item quantity from their shopping cart.
 -  Users should be able to preform a "transaction" to complete their purchase.
 
 ### Favorites (Partial CRUD)
