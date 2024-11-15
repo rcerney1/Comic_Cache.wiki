@@ -12,9 +12,10 @@
 -  Users should be able to update their Product(s).
 -  Users should be able to delete their Product(s).
 
-### Reviews (Partial CRUD)
+### Reviews (Full CRUD)
 -  Users should be able to view all reviews on a Product.
 -  Users should be able to create a review for a Product.
+-  Users should be able to edit their review for a Product.
 -  Users should be able to delete their review from a Product.
 
 ### Shopping Cart (Full CRUD)
